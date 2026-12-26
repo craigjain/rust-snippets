@@ -1,0 +1,2 @@
+# rust-snippets
+Daily practice
